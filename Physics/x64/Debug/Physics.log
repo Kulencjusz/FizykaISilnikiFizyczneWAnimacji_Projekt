@@ -1,0 +1,6 @@
+﻿  PhysicsCallback.cpp
+  main.cpp
+C:\Users\kusku\OneDrive\Pulpit\SEM2 ROK2 GRAFIKA MAGISTERKA\FIZYKA I SILNIKI FIZYCZNE W ANIMACJI\PROJEKT — kopia\Physics\main.cpp(467,20): warning C4244: "inicjowanie": konwersja z "double" do "float", możliwa utrata danych
+C:\Users\kusku\OneDrive\Pulpit\SEM2 ROK2 GRAFIKA MAGISTERKA\FIZYKA I SILNIKI FIZYCZNE W ANIMACJI\PROJEKT — kopia\Physics\main.cpp(481,20): warning C4244: "inicjowanie": konwersja z "double" do "float", możliwa utrata danych
+  Generowanie kodu...
+  Physics.vcxproj -> C:\Users\kusku\OneDrive\Pulpit\SEM2 ROK2 GRAFIKA MAGISTERKA\FIZYKA I SILNIKI FIZYCZNE W ANIMACJI\PROJEKT — kopia\x64\Debug\Physics.exe
